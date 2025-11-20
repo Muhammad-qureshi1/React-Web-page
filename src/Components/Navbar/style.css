@@ -1,0 +1,28 @@
+.container{
+    width: 100% !important;
+    display: flex;
+    justify-content: space-around;
+    /* padding: 20px; */
+    /* background-color: #659994; */
+    align-items: center;
+    font-family: sans-serif;
+}
+.img img{
+    width: 98px;
+}
+.items-center{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+.items-center li a{
+    text-decoration: none;
+    font-size: 17px;
+    color: #5d9697;
+    font-weight: 500;
+}
+.buttons{
+    display: flex;
+    gap: 13px;
+    width: 20%;
+}

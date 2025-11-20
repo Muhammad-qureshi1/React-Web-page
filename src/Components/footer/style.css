@@ -1,0 +1,10 @@
+
+.main{
+    background-color: #9563a0;
+}
+.footer {
+margin-top:10px ;
+display: flex;
+justify-content: center;
+color: white;
+}

@@ -1,0 +1,28 @@
+
+
+.productSection{
+    text-align: center;
+    /* margin-bottom: 400px; */
+    /* display: flex; */
+}
+.productSection h1{
+    color: #E85039;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+.product{
+    padding: 14px;
+    border: 1px solid #5d9697;
+    border-radius: 10px;
+    width: 200px;
+}
+.product img{
+    width: 125px;
+    height: 145px;
+}
